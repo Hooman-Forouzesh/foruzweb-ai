@@ -1,9 +1,6 @@
 <p align="center">
 
-  <img src="./hooman-forouzesh-git-foruzweb-ai.png
-Copy path
-" width="100%" alt="foruzweb-ai
-">
+  <img src="./hooman-forouzesh-git-foruzweb-ai.png" width="100%" alt="foruzweb-ai">
 
 </p>
 
