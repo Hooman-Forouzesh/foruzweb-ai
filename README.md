@@ -1,3 +1,12 @@
+<p align="center">
+
+  <img src="./hooman-forouzesh-git-foruzweb-ai.png
+Copy path
+" width="100%" alt="foruzweb-ai
+">
+
+</p>
+
 # 🤖 ForuzWeb AI (PHP)
 
 A modern AI chatbot built with **Pure PHP**, **MySQL**, and the **OpenRouter API**.
